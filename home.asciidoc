@@ -7,6 +7,10 @@ duic 是采用 **reactive** 编程开发的配置管理中心。它适用于传�
 
 **duic 的诞生并不仅是为了解决服务器应用的配置管理。**
 
+== 截屏
+image::screenshots/1.png[]
+image::screenshots/2.png[]
+
 == 特性
 * 集中配置管理，多应用多环境配置
 * 支持配置数据类型，数据格式

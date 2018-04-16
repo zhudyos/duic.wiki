@@ -7,7 +7,10 @@ duic 部署仅依赖于 https://www.mongodb.com[mongodb]，不依赖其它任何
 * java >= 1.8
 * mongodb >= 2.6
 
-TIP: 考虑到实际应用中我们一般都使用 linux 作为服务器，该文档目前只针对 linux 系统部署。
+[TIP]
+====
+考虑到实际应用中我们一般都使用 linux 作为服务器，该文档目前只针对 linux 系统部署。
+====
 
 == 配置
 
@@ -66,8 +69,11 @@ duic:
 ** `app.watch.updated.fixed-delay` 监控数据库配置更新时间间隔周期默认为 5 秒扫描一次数据库，将更新的配置加载至内存中（单位：毫秒）
 ** `app.watch.deleted.fixed-delay` 监控数据库配置删除时间音阶周期默认为 10 分钟挚友一次数据库，将删除的配置从内存中移除释放内存（单位：毫秒）
 
-TIP: 更详细的解释请参考 spring-boot 官方文档     
+[TIP]
+====
+更详细的解释请参考 spring-boot 官方文档     
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files[Application Property Files]
+====
 
 == 传统 java 方式部署
 . 确认 java 环境至少是 1.8 或以上的版本
@@ -106,14 +112,21 @@ $ cd /opt/duic
 $ wget https://github.com/zhudyos/duic/releases/download/1.4.1/duic-1.4.1.jar -O duic.jar
 ----
 +
-TIP: 在部署时需要将 url 中的版本替换为你需要的版本号，最好从 GitHub Releases 找到合适的版本后复制下载地址
+[TIP]
+====
+在部署时需要将 url 中的版本替换为你需要的版本号，最好从 GitHub Releases 找到合适的版本后复制下载地址
+====
 
 . 创建配置文件目录
 +
 ----
 $ mkdir config
 ----
-TIP: 确保当前目录是在 `/opt/duic` 目录中
++
+[TIP]
+====
+确保当前目录是在 `/opt/duic` 目录中
+====
 
 . 进入配置文件目录
 +
@@ -135,14 +148,22 @@ spring:
     mongodb:
       uri: mongodb://127.0.0.1:27017/duic
 ----
-TIP: 确保 `spring.data.mongodb.uri` 正确可连接至数据库
++
+[TIP]
+====
+确保 `spring.data.mongodb.uri` 正确可连接至数据库
+====
 
 . 启动 duic
 +
 ----
 $ java -Dspring.profiles.active=prod -jar duic.jar
 ----
-TIP: 不增加 `-Dspring.profiles.active=prod` 参数则以 `debug` 方式启动
++
+[TIP]
+====
+不增加 `-Dspring.profiles.active=prod` 参数则以 `debug` 方式启动
+====
 
 . 启动成功后可在 `logs/duic.log` 日志文件中看见类似的如下信息
 +
@@ -218,14 +239,22 @@ spring:
     mongodb:
       uri: mongodb://127.0.0.1:27017/duic
 ----
-TIP: 确保 `spring.data.mongodb.uri` 正确可连接至数据库
++
+[TIP]
+====
+确保 `spring.data.mongodb.uri` 正确可连接至数据库
+====
 
 . 启动镜像
 +
 ----
 $ docker run -d -p 7777:7777 -v $(pwd)/config:/app/config zhudyos/duic
 ----
-TIP: 将 `application.yml` 配置文件所在目录挂载到容器的 `/app/config` 目录中
++
+[TIP]
+====
+将 `application.yml` 配置文件所在目录挂载到容器的 `/app/config` 目录中
+====
 
 . 测试
 +
