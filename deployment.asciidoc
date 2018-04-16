@@ -71,7 +71,7 @@ duic:
 
 [TIP]
 ====
-更详细的解释请参考 spring-boot 官方文档https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files[Application Property Files]
+更详细的解释请参考 spring-boot 官方文档 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files[Application Property Files]
 ====
 
 == 传统 java 方式部署
