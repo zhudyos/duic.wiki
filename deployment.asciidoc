@@ -69,6 +69,7 @@ duic:
 ** `app.watch.updated.fixed-delay` 监控数据库配置更新时间间隔周期默认为 5 秒扫描一次数据库，将更新的配置加载至内存中（单位：毫秒）
 ** `app.watch.deleted.fixed-delay` 监控数据库配置删除时间音阶周期默认为 10 分钟挚友一次数据库，将删除的配置从内存中移除释放内存（单位：毫秒）
 
+
 [TIP]
 ====
 更详细的解释请参考 spring-boot 官方文档 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files[Application Property Files]
