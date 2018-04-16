@@ -58,7 +58,7 @@ duic:
 
 参数详细解释::
 * `server.port` 服务端口（默认为 `7777`）
-* `spring.reactor.stacktrace-mode.enabled` 启用 reactor 调用堆栈（默认为 `true`），设置为 `false` 可以提高性能，但是不建议修改该配置项。更详细的解释请参考 reactor 官方文档 http://projectreactor.io/docs/core/release/reference/#debug-activate[Activating Debug Mode]
+* `spring.reactor.stacktrace-mode.enabled` 启用 reactor 调用堆栈（默认为 `true`），设置为 `false` 可提高性能，但是不建议修改该配置项。更详细的解释请参考 reactor 官方文档 http://projectreactor.io/docs/core/release/reference/#debug-activate[Activating Debug Mode]
 * `spring.data.mongodb.uri` mongodb 数据库连接 uri
 * `duic` 应用程序基础配置
 ** `root-email` ROOT 用户邮箱，如果用户不存在则会直接创建他
