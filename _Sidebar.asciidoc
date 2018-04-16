@@ -1,0 +1,5 @@
+* https://github.com/zhudyos/duic/wiki/what-is-duic[什么是 duic]
+* https://github.com/zhudyos/duic/wiki/deployment[部署]
+** https://github.com/zhudyos/duic/wiki/deployment#%E4%BC%A0%E7%BB%9F-java-%E6%96%B9%E5%BC%8F%E9%83%A8%E7%BD%B2[传统 java 部署]
+** https://github.com/zhudyos/duic/wiki/deployment#docker-%E9%83%A8%E7%BD%B2[docker 部署]
+** https://github.com/zhudyos/duic/wiki/deployment#docker-compose-%E9%83%A8%E7%BD%B2[docker-compose 部署]
