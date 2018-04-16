@@ -18,9 +18,9 @@ duic 部署仅依赖于 https://www.mongodb.com[mongodb]，不依赖其它任何
 
 配置文件路径::
 
-. 当前目录的`/config`子目录
+. 当前目录的 `/config` 子目录
 . 当前目录
-. CLASSPATH `/config`包目录
+. CLASSPATH `/config` 包目录
 . CLASSPATH 根目录
 
 该列表按优先顺序排列（在列表中较高的位置定义的属性会覆盖在较低位置定义的属性）。
