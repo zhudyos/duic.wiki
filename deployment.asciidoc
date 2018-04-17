@@ -163,32 +163,23 @@ $ java -Dspring.profiles.active=prod -jar duic.jar
 [TIP]
 ====
 不增加 `-Dspring.profiles.active=prod` 参数则以 `debug` 方式启动
+
+在控制台看见如下日志输出即启动成功::
+----
+ ______              _    ______
+|_   _ `.           (_) .' ___  |
+  | | `. \ __   _   __ / .'   \_|
+  | |  | |[  | | | [  || |
+ _| |_.' / | \_/ |, | |\ `.___.'\
+|______.'  '.__.'_/[___]`.____ .'
+:: duic ::          (v1.5.0-beta)
+2018-04-17 13:33:34,495 INFO  i.z.d.server.Application$Companion - Starting Application.Companion v1.5.0-beta on bd29aece4869 with PID 5 (/app/duic.jar started by root in /app)
+2018-04-17 13:33:34,516 INFO  i.z.d.server.Application$Companion - The following profiles are active: prod
+2018-04-17 13:33:42,835 INFO  r.i.netty.tcp.BlockingNettyContext - Started HttpServer on /0.0.0.0:7777
+2018-04-17 13:33:42,839 INFO  o.s.b.w.e.netty.NettyWebServer - Netty started on port(s): 7777
+2018-04-17 13:33:42,845 INFO  i.z.d.server.Application$Companion - Started Application.Companion in 10.39 seconds (JVM running for 13.063)
+----
 ====
-
-. 启动成功后可在 `logs/duic.log` 日志文件中看见类似的如下信息
-+
-----
-2018-04-12 11:27:16,786 INFO  o.s.boot.SpringApplication -
-  .   ____          _            __ _ _
- /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
-( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
- \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
-  '  |____| .__|_| |_|_| |_\__, | / / / /
- =========|_|==============|___/=/_/_/_/
- :: Spring Boot ::        (v2.0.1.RELEASE)
-
-
-2018-04-12 11:27:17,195 INFO  i.z.d.server.Application$Companion - Starting Application.Companion on e629cf1fe74f with PID 7 (/app/duic.jar started by root in /app)
-2018-04-12 11:27:17,195 INFO  i.z.d.server.Application$Companion - The following profiles are active: prod
-
-...
-
-2018-04-12 11:27:20,558 INFO  o.s.j.e.a.AnnotationMBeanExporter - Registering beans for JMX exposure on startup
-2018-04-12 11:27:20,572 INFO  o.s.s.a.ScheduledAnnotationBeanPostProcessor - No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
-2018-04-12 11:27:20,690 INFO  r.i.netty.tcp.BlockingNettyContext - Started HttpServer on /0:0:0:0:0:0:0:0%0:7777
-2018-04-12 11:27:20,690 INFO  o.s.b.w.e.netty.NettyWebServer - Netty started on port(s): 7777
-2018-04-12 11:27:20,696 INFO  i.z.d.server.Application$Companion - Started Application.Companion in 4.995 seconds (JVM running for 7.767)
-----
 
 . 测试
 +
