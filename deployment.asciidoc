@@ -173,6 +173,7 @@ $ java -Dspring.profiles.active=prod -jar duic.jar
  _| |_.' / | \_/ |, | |\ `.___.'\
 |______.'  '.__.'_/[___]`.____ .'
 :: duic ::          (v1.5.0-beta)
+
 2018-04-17 13:33:34,495 INFO  i.z.d.server.Application$Companion - Starting Application.Companion v1.5.0-beta on bd29aece4869 with PID 5 (/app/duic.jar started by root in /app)
 2018-04-17 13:33:34,516 INFO  i.z.d.server.Application$Companion - The following profiles are active: prod
 2018-04-17 13:33:42,835 INFO  r.i.netty.tcp.BlockingNettyContext - Started HttpServer on /0.0.0.0:7777
