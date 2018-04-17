@@ -1,0 +1,72 @@
+= 设计与实现
+
+**duic 的设计目标是统一不同应用的配置管理方式，创造更人性化的配置编辑方式，提供更灵活的配置获取方式。**
+
+== 基础模型
+image::images/basic-model.png[]
+
+duic 配置中心实现是主动拉取配置，不支持推送配置信息（后期会支持配置状态监控 `watch state`）。
+
+== 部署模型
+image::images/deploy-model.png[]
+
+duic 配置中心部署非常简单，仅依赖 mongodb，不依赖其它任何中间件即支持分布式集群部署，如果你需要集群部署只需要在 duic 前增加类似 nginx 的负载均衡器即可。
+并且 duic 是将所有的配置信息加载到 JVM 内存中，客户端获取配置会直接从 JVM 内存中返回以达到最高性能，由于客户端在访问配置时几乎不会直接查询数据库，所以 duic
+对于数据库的压力非常小。
+[TIP]
+====
+duic 默认会每5秒扫描一次数据库配置更新状态，将修改过的配置信息同步到 JVM 内存中。
+====
+
+== HTTP 接口设计
+https://github.com/zhudyos/duic/blob/master/src/main/doc/duic-open-api.yml[OpenAPI 3.0 接口文档]
+
+* `/apps/states/{name}/{profiles}`
++
+该接口用于检查配置状态，当配置更新后配置状态也相应的发生变动，客户端可以利用该状态来确定配置是否有更新，当确认配置更新时重载配置。
+
+* `/apps/{name}/{profiles}`
++
+拉取应用 `profiles` 的全部配置，以 JSON 数据格式返回。
+
+* `/apps/{name}/{profiles}/{key}`
++
+拉取某个应用下 `profiles` 指定 `key` 的配置，以 JSON 数据格式返回。 `key`` 支持按 `.` 分隔，**父 key 可以获取子项的所有配置**。
++
+[TIP]
+====
+* **获取 `k1` 项的配置**
++
+request::
+`$ curl https://duic.zhudy.io/api/v1/apps/sample/first/k1`
+response::
++
+```
+{
+  "string":"samples first k1 string",
+  "int":11,
+  "array":[
+    1,
+    2,
+    3
+  ],
+  "multiple_lines":"sample\nfirst\nmultiple\nlines"
+}
+```
+* **获取 `k1.string` 项的配置**
++
+request::
+`$ curl https://duic.zhudy.io/api/v1/apps/sample/first/k1.string`
+response::
++
+```
+{
+  "value":"samples first k1 string"
+}
+```
+====
+
+[IMPORTANT]
+====
+所有的 HTTP 接口中 `profiles` 参数都支持多个按 `,` 英文逗号分隔，多个 `profile` 中的配置会进行深度合并返回。排列在后面的 `profile` 会覆盖前面 `profile` 中的配置。
+====
