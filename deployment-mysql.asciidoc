@@ -16,6 +16,9 @@ CREATE DATABASE IF NOT EXISTS `duic`;
 .application.yml
 [source,yaml]
 ----
+logging:
+  level: INFO
+
 spring:
   datasource:
     url: jdbc:mysql://127.0.0.1:3306/duic?autoReconnect=true&useServerPrepStmts=true
@@ -24,10 +27,32 @@ spring:
 ----
 
 参数详细解释::
-* `spring.datasource` 数据源
-** `url` mysql 连接地址
-** `username` mysql 连接用户
-** `password` mysql 连接用户密码
+* `logging.level` **日志级别默认为 `DEBUG` 可选值有 `TRACE, DEBUG, INFO, WARN, ERROR, FATAL, OFF`**
+* `spring.datasource` **数据源**
+** `url` **mysql 连接地址**
+** `username` **mysql 连接用户**
+** `password` **mysql 连接用户密码**
+
+== docker 部署
+镜像已经同步至 docker 官方镜像仓库 https://hub.docker.com/r/zhudyos/duic[https://hub.docker.com/r/zhudyos/duic]。
+
+. 启动镜像
++
+----
+$ docker run -d -p 7777:7777 -e DUIC_OPTS=-Dspring.profiles.active=mysql -v $(pwd)/config:/app/config zhudyos/duic
+----
++
+[TIP]
+====
+. 将 `application.yml` 配置文件所在目录挂载到容器的 `/app/config` 目录中
+. 通过 `DUIC_OPTS` 环境变量设置数据库类型
+====
+
+. 测试
++
+----
+$ curl http://localhost:7777/index.html
+----
 
 == 传统 java 方式部署
 . 确认 java 环境至少是 1.8 或以上的版本
@@ -89,14 +114,13 @@ $ touch application.yml
 . 启动 duic
 +
 ----
-$ java -Dspring.profiles.active=mysql,prod -jar duic.jar
+$ java -Dspring.profiles.active=mysql -jar duic.jar
 ----
 +
 [TIP]
 ====
 spring.profiles.active::
 * `mysql` 使用 mysql 存储配置数据时该参数必须增加
-* `prod` 该参数非必须，如果不设置则以 `debug` 方式启动 duic
 在控制台看见如下日志输出即启动成功::
 ----
  ______              _    ______
