@@ -17,7 +17,8 @@ CREATE DATABASE IF NOT EXISTS `duic`;
 [source,yaml]
 ----
 logging:
-  level: INFO
+  level:
+    root: info
 
 spring:
   datasource:
