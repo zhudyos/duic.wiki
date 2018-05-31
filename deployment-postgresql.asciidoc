@@ -1,4 +1,4 @@
-= 使用 mysql 部署
+= 使用 PostgreSQL 部署
 
 duic 支持使用 PostgreSQL 存储配置数据。
 
