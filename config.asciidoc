@@ -1,0 +1,18 @@
+|===
+| 配置项 | 默认值 | 描述 | 是否可选
+
+| `server.port` | 7777 | 应用访问端口 | 
+| `server.address` | 0.0.0.0 | 服务绑定本地网卡接口 |
+| `spring.datasource.url` || 数据库连接 URL | 使用关系型数据库必选
+| `spring.datasource.username` || 数据库连接用户名| 使用关系型数据库必选
+
+| `spring.datasource.password` || 数据库连接密码 | 使用关系型数据库必选
+
+| `spring.data.mongodb.uri` || MongoDB 连接 URI | 使用 MongoDB 必选
+| `duic.root-email` | kevinz@weghst.com | 默认超级帐户邮箱 |
+| `duic.root-password` | 123456 | 超级帐户初始密码 |
+| `duic.jwt.secret` | | 管理控制台 token 加密串 |
+| `duic.jwt.expires-in` | 7200 | 管理控制台 token 默认过期时间（秒）|
+| `duic.app.watch.updated.fixed-delay` | 6000 | 轮询数据库配置更新间隔周期（毫秒）|
+| `duic.app.watch.deleted.fixed-delay` | 600000 | 轮询数据库配置删除间隔周期（毫秒）|
+|===
