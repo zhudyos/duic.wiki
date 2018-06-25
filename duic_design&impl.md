@@ -187,7 +187,7 @@ Transfer/sec:     77.10MB
 
 CPU 报告
 
-![DuiC CPU Report](images/duic-cpus%-20180625.png)
+![DuiC CPU Report](images/duic-cpus-20180625.png)
 
 GC 报告
 
