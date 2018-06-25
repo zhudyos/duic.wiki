@@ -132,25 +132,25 @@ duic 是完全采用 [Reactive Programming](https://www.reactive-streams.org/) �
 
 [OpenAPI 3.0 文档](https://github.com/zhudyos/duic/blob/master/src/main/doc/duic-open-api.yml)
 
-### 获取配置状态
+获取配置状态
 
 ```text
 GET /apps/states/{name}/{profiles}
 ```
 
-### 监控配置状态
+监控配置状态
 
 ```text
 GET /apps/watches/{name}/{profiles}
 ```
 
-### 获取配置
+获取配置
 
 ```text
 GET /apps/{name}/{profiles}
 ```
 
-### 按需获取配置
+按需获取配置
 
 ```text
 GET /apps/{name}/{profiles}/{key}
@@ -195,4 +195,4 @@ GC 报告
 
 ## 结语
 
-duic 配置中心源码仓库 [https://github.com/zhudyos/duic](https://github.com/zhudyos/duic)，欢迎大家提供任何意见，建议和吐槽。
+duic 配置中心源码仓库 [https://github.com/zhudyos/duic](https://github.com/zhudyos/duic) 欢迎大家提供任何建议，意见和吐槽。
