@@ -104,11 +104,11 @@ duic 对于数据库的压力非常的小，所以基本上数据库你只需要
 
 duic 是完全采用 [Reactive Programming](https://www.reactive-streams.org/) 实现。使用技术主要有 kotlin、spring-webflux、spring-boot、vue.js、gradle。
 
-![DuiC Features](images\duic-features.png)
+![DuiC Features](images/duic-features.png)
 
 ### 配置实时更新
 
-![DuiC Reload](images\duic-reload-a.png)
+![DuiC Reload](images/duic-reload-a.png)
 
 1. 客户端启动时获取配置及配置状态。
 2. 使用 `/apps/watches/{name}/{profiles}` 接口监控服务端配置状态变化。
