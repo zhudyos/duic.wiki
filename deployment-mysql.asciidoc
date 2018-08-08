@@ -8,7 +8,7 @@ duic 支持使用 MySQL 存储配置数据（兼容 MariaDB）。
 
 == 创建数据库
 ----
-CREATE DATABASE IF NOT EXISTS `duic`;
+CREATE DATABASE IF NOT EXISTS `duic` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 ----
 
 == 启动配置
