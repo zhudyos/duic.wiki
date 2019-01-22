@@ -16,18 +16,13 @@ CREATE DATABASE IF NOT EXISTS `duic` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 .application.yml
 [source,yaml]
 ----
-spring:
-  datasource:
-    url: jdbc:mysql://127.0.0.1:3306/duic?autoReconnect=true&useServerPrepStmts=true
-    username: root
-    password: root
+duic:
+  mysql:
+    url: jdbc:mysql://username@password:127.0.0.1:3306/duic?autoReconnect=true&useServerPrepStmts=true
 ----
 
 参数详细解释::
-* `spring.datasource` **数据源**
-** `url` **mysql 连接地址**
-** `username` **mysql 连接用户**
-** `password` **mysql 连接用户密码**
+* `duic.mysql.url` MySQL 数据库连接地址
 
 == docker 部署
 镜像已经同步至 docker 官方镜像仓库 https://hub.docker.com/r/zhudyos/duic[https://hub.docker.com/r/zhudyos/duic]。
