@@ -13,7 +13,7 @@ CREATE DATABASE IF NOT EXISTS `duic` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 
 == 启动配置
 
-.application.yml
+.duic.yml
 [source,yaml]
 ----
 duic:
