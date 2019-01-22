@@ -13,21 +13,16 @@ CREATE DATABASE duic;
 
 == 启动配置
 
-.application.yml
+.duic.yml
 [source,yaml]
 ----
-spring:
-  datasource:
-    url: jdbc:postgresql://127.0.0.1:5432/duic
-    username: postgres
-    password: postgres
+duic:
+  postgresql:
+    url: jdbc:postgresql://username:password@127.0.01:5432/duic
 ----
 
 参数详细解释::
-* `spring.datasource` **数据源**
-** `url` **PostgreSQL 连接地址**
-** `username` **PostgreSQL 连接用户**
-** `password` **PostgreSQL 连接用户密码**
+* `duic.postgresql.url` PostgreSQL 数据库连接地址。
 
 == docker 部署
 镜像已经同步至 docker 官方镜像仓库 https://hub.docker.com/r/zhudyos/duic[https://hub.docker.com/r/zhudyos/duic]。
