@@ -74,7 +74,6 @@ duic 配置管理方式与其它配置中心是完全不一样的，我们放弃
 * 支持配置 IP 访问限制
 * 支持配置 TOKEN 校验
 * 支持 MySQL 存储配置
-* 支持 Oracle 存储配置
 * 支持 PostgreSQL 存储配置
 * 支持 MongoDB 存储配置
 * 支持 Docker 部署
