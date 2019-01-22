@@ -2,7 +2,6 @@
 * https://github.com/zhudyos/duic/wiki/deployment[部署]
 ** https://github.com/zhudyos/duic/wiki/config[服务配置]
 ** https://github.com/zhudyos/duic/wiki/deployment-mysql[MySQL 部署]
-** https://github.com/zhudyos/duic/wiki/deployment-oracle[Oracle 部署]
 ** https://github.com/zhudyos/duic/wiki/deployment-postgresql[PostgreSQL 部署]
 ** https://github.com/zhudyos/duic/wiki/deployment#%E4%BC%A0%E7%BB%9F-java-%E6%96%B9%E5%BC%8F%E9%83%A8%E7%BD%B2[传统 Java 部署]
 ** https://github.com/zhudyos/duic/wiki/deployment#docker-%E9%83%A8%E7%BD%B2[Docker 部署]
