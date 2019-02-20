@@ -157,7 +157,7 @@ spring:
 . 启动 duic
 +
 ----
-$ java -Dspring.profiles.active=prod -jar duic.jar
+$ java -Dspring.profiles.active=mongodb -jar duic.jar
 ----
 +
 [TIP]
