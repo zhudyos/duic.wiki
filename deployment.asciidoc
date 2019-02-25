@@ -209,18 +209,17 @@ $ cd config
 $ touch application.yml
 ----
 
-. 将 `spring.data.mongodb.uri` 写入 `config/application.yml` 配置文件
+. 将 `duic.mongodb.url` 写入 `config/application.yml` 配置文件
 +
 ----
-spring:
-  data:
-    mongodb:
-      uri: mongodb://127.0.0.1:27017/duic
+duic:
+  mongodb:
+    url: mongodb://127.0.0.1:27017/duic
 ----
 +
 [TIP]
 ====
-确保 `spring.data.mongodb.uri` 正确可连接至数据库
+确保 `duic.mongodb.url` 正确可连接至数据库
 ====
 
 . 启动镜像
