@@ -18,7 +18,7 @@ CREATE DATABASE IF NOT EXISTS `duic` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 ----
 duic:
   mysql:
-    url: jdbc:mysql://username@password:127.0.0.1:3306/duic?autoReconnect=true&useServerPrepStmts=true
+    url: jdbc:mysql://username:password@127.0.0.1:3306/duic?autoReconnect=true&useServerPrepStmts=true
 ----
 
 参数详细解释::
